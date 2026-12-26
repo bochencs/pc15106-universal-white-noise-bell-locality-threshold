@@ -1,0 +1,2 @@
+$ python3 check_15106.py
+Passed scalar moment and constant checks, 3 exact spherical inversions and 1008 complex POVM joint probabilities.

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification code, please cite it as below."
+title: "The Universal Bell-Locality Threshold under White Noise has Order (log d)^2/d^2 (PC-15106)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+repository-code: "https://github.com/bochencs/pc15106-universal-white-noise-bell-locality-threshold"
+license: CC-BY-4.0
